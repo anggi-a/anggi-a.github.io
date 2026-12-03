@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anggi Ariskhan | Strategy, Operations and Social Impact, London</title>
+<meta name="description" content="Anggi Ariskhan: strategy, operations and programme leader with nine years of experience at TikTok Shop, JD.com, Halodoc and Home Credit, and an MSc with Distinction from LSE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Spectral:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #F3F6FB;
+    --ink: #1B2A45;
+    --body: #3A4252;
+    --muted: #6A7283;
+    --accent: #1F5FBF;
+    --rule: #D5DEEC;
+    --serif: "Spectral", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", "Segoe UI", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --paper: #0F1A2E;
+      --ink: #E8ECF3;
+      --body: #C3C9D4;
+      --muted: #8E97A8;
+      --accent: #6FA8F5;
+      --rule: #25344F;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--body);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.5rem; }
+  a { color: var(--ink); text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  /* Hero */
+  .hero { padding: 5rem 0 3rem; border-bottom: 1px solid var(--rule); }
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(2.75rem, 9vw, 5.25rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin: 0 0 1.5rem;
+  }
+  .hero h1 span { display: block; }
+  .lede { font-family: var(--serif); font-size: 1.375rem; line-height: 1.45; color: var(--ink); max-width: 36rem; margin: 0 0 1.75rem; }
+  .contact { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.975rem; }
+  .contact li { color: var(--muted); }
+
+  /* Sections */
+  section { padding: 3rem 0; border-bottom: 1px solid var(--rule); }
+  h2 { font-family: var(--serif); font-weight: 600; font-size: 1.75rem; color: var(--ink); margin: 0 0 1.75rem; }
+  h3 { font-family: var(--sans); font-weight: 600; font-size: 1.0625rem; color: var(--ink); margin: 0 0 0.35rem; }
+  p { margin: 0 0 1rem; }
+
+  /* Results: the result first, then how */
+  .result { display: grid; grid-template-columns: 11rem 1fr; gap: 0 1.75rem; padding: 1.25rem 0; }
+  .result + .result { border-top: 1px solid var(--rule); }
+  .figure { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.1; color: var(--accent); margin: 0; font-variant-numeric: lining-nums tabular-nums; }
+  .result p { margin: 0 0 0.35rem; }
+  .where { font-size: 0.9rem; color: var(--muted); }
+
+  /* Career path */
+  .path { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--rule); }
+  .path li { position: relative; padding: 0 0 1.5rem 1.5rem; }
+  .path li::before { content: ""; position: absolute; left: -7px; top: 0.45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
+  .path li:last-child { padding-bottom: 0; }
+  .years { display: block; font-size: 0.9rem; color: var(--muted); }
+
+  /* Consulting projects */
+  .project + .project { margin-top: 2.25rem; padding-top: 2.25rem; border-top: 1px solid var(--rule); }
+  .project-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .project-head h3, .project-head .where { margin: 0; }
+  .logo { width: 64px; height: 64px; object-fit: contain; background: #fff; border-radius: 8px; padding: 6px; border: 1px solid var(--rule); flex-shrink: 0; }
+  .project strong { color: var(--ink); font-weight: 600; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: 7rem 1fr; gap: 0.9rem 1.75rem; margin: 0; }
+  .skills dt { font-family: var(--serif); font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+  @media (max-width: 640px) {
+    .skills { grid-template-columns: 1fr; gap: 0.15rem; }
+    .skills dd { margin-bottom: 0.9rem; }
+  }
+
+  .tool { font-size: 1.125rem; }
+  footer { padding: 2rem 0 3rem; font-size: 0.9rem; color: var(--muted); }
+
+  @media (max-width: 640px) {
+    .hero { padding-top: 3.5rem; }
+    .result { grid-template-columns: 1fr; }
+    .figure { margin-bottom: 0.4rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <h1><span>Anggi</span><span>Ariskhan</span></h1>
+    <p class="lede">Nine years in strategy, operations and new business launches at TikTok Shop, JD.com, Halodoc and Home Credit, recovering $11.8M in potential sales, saving $6.5M in costs and launching new products and services. Alongside that, a decade coaching Indonesia&rsquo;s national debate teams, and an MSc in Social Innovation and Entrepreneurship from LSE, with Distinction.</p>
+    <ul class="contact">
+      <li>London, UK</li>
+      <li><a href="mailto:aanggi09@gmail.com">aanggi09@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/anggiariskhan/">LinkedIn</a></li>
+      <li><a href="https://raidlog-depmap-byaanggi.lovable.app">RAID log tool</a></li>
+    </ul>
+  </header>
+
+  <section id="results" aria-labelledby="results-h">
+    <h2 id="results-h">Selected results</h2>
+
+    <article class="result">
+      <p class="figure">$11.8M</p>
+      <div>
+        <h3>Potential sales recovered from penalised sellers</h3>
+        <p>Found that hundreds of sellers were locked out of campaigns for policy breaches they did not understand. Designed a recovery programme where sellers committed to training and shop-health targets, and delivered the training myself. The programme was adopted nationwide across every category.</p>
+        <p class="where">TikTok Shop, Indonesia</p>
+      </div>
+    </article>
+
+    <article class="result">
+      <p class="figure">60.8 to 76.0</p>
+      <div>
+        <h3>Category customer satisfaction (NPS) over 18 months</h3>
+        <p>Traced complaints to fraudulent sellers and slow seller operations. Worked with risk and governance teams to remove fraudulent shops and block new ones, and cut delivery lead time from 40.4 to 20.9 hours. First category to hit its satisfaction target.</p>
+        <p class="where">TikTok Shop, Indonesia</p>
+      </div>
+    </article>
+
+    <article class="result">
+      <p class="figure">77&times;</p>
+      <div>
+        <h3>Sales growth for food sellers during COVID-19</h3>
+        <p>Designed and ran months of training webinars for more than 500 new food and beverage sellers, over half of them women-owned home businesses, helping them grow into employers.</p>
+        <p class="where">TikTok Shop, Indonesia</p>
+      </div>
+    </article>
+
+    <article class="result">
+      <p class="figure">$1.5M</p>
+      <div>
+        <h3>Monthly sales restored from 22 wrongly penalised accounts</h3>
+        <p>Built a dashboard that flagged sellers penalised in error for intellectual property violations, proposed revoking those penalties, and retrained the sellers. Compliance violations fell by 9%.</p>
+        <p class="where">TikTok Shop, Indonesia</p>
+      </div>
+    </article>
+
+    <article class="result">
+      <p class="figure">&minus;13% to +4%</p>
+      <div>
+        <h3>Gross margin on the logistics subsidy</h3>
+        <p>Directed a cost optimisation project that saved close to Rp 100 billion (about $6.5M). Earned the company&rsquo;s Employee Hero award.</p>
+        <p class="where">JD.ID (JD.com Indonesia)</p>
+      </div>
+    </article>
+
+    <article class="result">
+      <p class="figure">1 month</p>
+      <div>
+        <h3>To launch an at-home testing service</h3>
+        <p>Led market research and go-to-market for antigen, vaccine and HIV testing at home during the pandemic, securing 10 partner clinics for the pilot.</p>
+        <p class="where">Halodoc, Indonesia</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="impact" aria-labelledby="impact-h">
+    <h2 id="impact-h">Social impact and education</h2>
+
+    <h3>MSc Social Innovation and Entrepreneurship, LSE (Distinction, 2026)</h3>
+    <p>Dissertation on financing the Escuela Nueva school model in rural Indonesia through a Social Impact Bond, which won the Best Research Dissertation award on the programme.</p>
+
+    <h3>Debate coaching for the Indonesian government</h3>
+    <p>Lead coach for the Jakarta provincial team for nine years, running selections with thousands of participants and producing three national champion teams. National coach for Indonesia at the World Schools Debating Championship 2024, where the team won Best EFL Team.</p>
+
+    <h3>Volunteering</h3>
+    <p>Teaching English and building mini libraries in under-served communities in Indonesia since 2013. Volunteering with FoodCycle in London.</p>
+  </section>
+
+  <section id="consulting" aria-labelledby="consulting-h">
+    <h2 id="consulting-h">Consulting projects</h2>
+
+    <article class="project">
+      <div class="project-head">
+        <img class="logo" src="logos/regenize.png" alt="Regenize logo" onerror="this.remove()">
+        <div>
+          <h3>Regenize</h3>
+          <p class="where">Cape Town, South Africa. LSE MSc project, graded Distinction</p>
+        </div>
+      </div>
+      <p><strong>The question.</strong> Regenize runs community recycling programmes in under-served townships and wanted to understand how to grow its social and environmental impact.</p>
+      <p><strong>What I did.</strong> Ran a qualitative case study with semi-structured interviews and thematic coding, then applied stakeholder analysis, legitimacy frameworks, a Theory of Change and a Logic Model to map its social and environmental impact.</p>
+      <p><strong>Outcome.</strong> Delivered an analysis report with a Theory of Change for the organisation and recommendations on strengthening its social impact and keeping its work aligned with its mission.</p>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <img class="logo" src="logos/rosebud.png" alt="Rosebud Economic Development Corporation logo" onerror="this.remove()">
+        <div>
+          <h3>Rosebud Economic Development Corporation (REDCO)</h3>
+          <p class="where">Rosebud Sioux Tribe, South Dakota, USA. LSE MSc project, graded Distinction</p>
+        </div>
+      </div>
+      <p><strong>The question.</strong> REDCO was moving the Tribe toward wind and geothermal energy and needed community support that respected Indigenous energy sovereignty and built long-term community wealth.</p>
+      <p><strong>What I did.</strong> Used design thinking and systems thinking, grounded in a literature review on Indigenous energy sovereignty, to engage stakeholders and align the strategy with tribal priorities and culture.</p>
+      <p><strong>Outcome.</strong> Produced a culturally aligned communication strategy and development pathways for community wealth building.</p>
+    </article>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <h2 id="skills-h">Skills</h2>
+    <dl class="skills">
+      <dt>Delivery</dt>
+      <dd>Programme and project management (Agile, Scrum, Waterfall), operations, event management, RAID logs and dependency mapping, process mapping (MS Visio), vendor and stakeholder management, go-to-market</dd>
+      <dt>Analysis</dt>
+      <dd>Data analysis and dashboards, advanced Excel, SQL (foundational), ROI and P&amp;L modelling, forecasting</dd>
+      <dt>Impact</dt>
+      <dd>Theory of Change, impact measurement and reporting, design and systems thinking, training and facilitation, public speaking</dd>
+    </dl>
+  </section>
+
+  <section id="career" aria-labelledby="career-h">
+    <h2 id="career-h">Career</h2>
+    <ol class="path">
+      <li><h3>Category Strategist, ByteDance (TikTok Shop)</h3><span class="years">June 2021 to November 2025, Jakarta</span></li>
+      <li><h3>Founder, Home Bakery</h3><span class="years">November 2020 to June 2021, Jakarta</span></li>
+      <li><h3>Business Manager, Halodoc</h3><span class="years">August 2020 to November 2020, Jakarta</span></li>
+      <li><h3>Business Improvement Junior Manager, JD.ID</h3><span class="years">January 2019 to August 2020, Jakarta</span></li>
+      <li><h3>Process Improvement Assistant Manager, Home Credit Indonesia</h3><span class="years">January 2017 to January 2019, Jakarta</span></li>
+    </ol>
+  </section>
+
+  <section id="tools" aria-labelledby="tools-h">
+    <h2 id="tools-h">Something I built</h2>
+    <p class="tool"><a href="https://raidlog-depmap-byaanggi.lovable.app">https://raidlog-depmap-byaanggi.lovable.app</a></p>
+    <p>An AI tool that helps programme and project managers keep their RAID logs (risks, assumptions, issues, dependencies) and map dependencies between teams.</p>
+    <p>Certificates: Google Agile Project Management (2026), BlueDot Impact&rsquo;s Future of AI (2026). Languages: Indonesian (native), English (professional), Mandarin (conversational).</p>
+  </section>
+
+  <footer>
+    <p>Right to work in the UK, no sponsorship needed. <a href="mailto:aanggi09@gmail.com">Email me</a> to talk.</p>
+  </footer>
+
+</div>
+</body>
+</html>
